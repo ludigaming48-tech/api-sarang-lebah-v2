@@ -1,0 +1,11 @@
+{
+  "name": "api-di-depan-sarang-lebah",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Api di Depan Sarang Lebah - video stickman di dunia 3D dari kode, 1080x1920 30 fps",
+  "dependencies": {
+    "puppeteer": "24.43.1",
+    "three": "0.180.0"
+  }
+}

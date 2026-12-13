@@ -1,0 +1,79 @@
+name: Render lebah v2
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = 3 frame uji, full = 13 segmen paralel"
+        required: true
+        default: test
+        type: choice
+        options: [test, full]
+
+jobs:
+  test:
+    if: inputs.mode == 'test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Pasang ffmpeg dan font yang sama dengan mesin lokal
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-noto-core
+          fc-match Georgia; fc-match 'Georgia:weight=900'; fc-match Arial; fc-match 'Arial:weight=800'
+          ffmpeg -version | head -1
+      - name: Pasang dependensi
+        run: npm install --no-audit --no-fund
+      - name: Render 3 frame uji
+        env:
+          TIMES: "[2.0, 6.5, 16.0]"
+          OUT: out/uji-ci
+        run: |
+          node tools/render-frames.mjs
+          ls -l out/uji-ci
+          test "$(find out/uji-ci -name '*.jpg' -size +50k | wc -l)" = 3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: uji-ci
+          path: out/uji-ci/
+          retention-days: 7
+
+  render:
+    if: inputs.mode == 'full'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        segmen: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Pasang ffmpeg dan font yang sama dengan mesin lokal
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-noto-core
+          fc-match Georgia; fc-match 'Georgia:weight=900'; fc-match Arial; fc-match 'Arial:weight=800'
+      - name: Pasang dependensi
+        run: npm install --no-audit --no-fund
+      - name: Render segmen ${{ matrix.segmen }}
+        env:
+          SOFTWARE: "1"
+          SEGMEN: ${{ matrix.segmen }}
+        run: |
+          node tools/render-segmen.mjs
+          ls -l out/segmen
+      - uses: actions/upload-artifact@v4
+        with:
+          name: segmen-${{ matrix.segmen }}
+          path: |
+            out/segmen/*.mp4
+            out/segmen/meta.json
+          retention-days: 7
+          if-no-files-found: error
