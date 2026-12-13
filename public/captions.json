@@ -1,1411 +1,1411 @@
 {
- "duration": 63.432,
- "voice": "id-ID-ArdiNeural rate 1.23",
+ "duration": 61.168,
+ "voice": "H pria muda Indonesia speed 132",
  "lufsTarget": -14,
  "words": [
   {
-   "start": 0.095,
-   "end": 0.36,
+   "start": 0.0,
+   "end": 0.3,
    "text": "Saat"
   },
   {
-   "start": 0.36,
-   "end": 0.603,
+   "start": 0.3,
+   "end": 0.54,
    "text": "ribuan"
   },
   {
-   "start": 0.603,
-   "end": 0.786,
+   "start": 0.54,
+   "end": 0.82,
    "text": "lebah"
   },
   {
-   "start": 0.786,
-   "end": 0.969,
+   "start": 0.82,
+   "end": 1.02,
    "text": "mulai"
   },
   {
-   "start": 0.969,
-   "end": 1.376,
+   "start": 1.02,
+   "end": 1.4,
    "text": "marah,"
   },
   {
-   "start": 1.62,
-   "end": 1.955,
+   "start": 1.66,
+   "end": 2.02,
    "text": "pawangnya"
   },
   {
-   "start": 1.955,
-   "end": 2.107,
+   "start": 2.02,
+   "end": 2.2,
    "text": "malah"
   },
   {
-   "start": 2.107,
-   "end": 2.433,
+   "start": 2.2,
+   "end": 2.52,
    "text": "menyalakan"
   },
   {
-   "start": 2.433,
-   "end": 2.605,
+   "start": 2.52,
+   "end": 2.86,
    "text": "api"
   },
   {
-   "start": 2.606,
-   "end": 2.849,
+   "start": 2.86,
+   "end": 3.16,
    "text": "tepat"
   },
   {
-   "start": 2.849,
-   "end": 2.921,
+   "start": 3.16,
+   "end": 3.26,
    "text": "di"
   },
   {
-   "start": 2.921,
-   "end": 3.114,
+   "start": 3.26,
+   "end": 3.44,
    "text": "depan"
   },
   {
-   "start": 3.114,
-   "end": 3.54,
+   "start": 3.44,
+   "end": 3.76,
    "text": "sarang."
   },
   {
-   "start": 4.218,
-   "end": 4.461,
+   "start": 4.12,
+   "end": 4.32,
    "text": "Pemilik"
   },
   {
-   "start": 4.461,
-   "end": 4.675,
+   "start": 4.32,
+   "end": 4.52,
    "text": "pasar"
   },
   {
-   "start": 4.675,
-   "end": 5.193,
+   "start": 4.52,
+   "end": 4.98,
    "text": "berteriak,"
   },
   {
-   "start": 5.407,
-   "end": 5.64,
+   "start": 5.24,
+   "end": 5.42,
    "text": "satu"
   },
   {
-   "start": 5.64,
-   "end": 5.864,
+   "start": 5.42,
+   "end": 5.7,
    "text": "percik"
   },
   {
-   "start": 5.864,
-   "end": 6.159,
+   "start": 5.7,
+   "end": 5.92,
    "text": "saja"
   },
   {
-   "start": 6.159,
-   "end": 6.331,
+   "start": 5.92,
+   "end": 6.1,
    "text": "bisa"
   },
   {
-   "start": 6.331,
-   "end": 6.646,
+   "start": 6.1,
+   "end": 6.48,
    "text": "membakar"
   },
   {
-   "start": 6.646,
-   "end": 6.941,
+   "start": 6.48,
+   "end": 6.84,
    "text": "seluruh"
   },
   {
-   "start": 6.941,
-   "end": 7.307,
+   "start": 6.84,
+   "end": 7.06,
    "text": "festival"
   },
   {
-   "start": 7.307,
-   "end": 7.693,
+   "start": 7.06,
+   "end": 7.46,
    "text": "madu."
   },
   {
-   "start": 8.384,
-   "end": 8.709,
+   "start": 7.82,
+   "end": 8.14,
    "text": "Pedagang"
   },
   {
-   "start": 8.709,
-   "end": 8.953,
+   "start": 8.14,
+   "end": 8.44,
    "text": "menutup"
   },
   {
-   "start": 8.953,
-   "end": 9.35,
+   "start": 8.44,
+   "end": 8.66,
    "text": "kendi,"
   },
   {
-   "start": 9.594,
-   "end": 9.939,
+   "start": 9.04,
+   "end": 9.38,
    "text": "anak-anak"
   },
   {
-   "start": 9.939,
-   "end": 10.366,
+   "start": 9.38,
+   "end": 9.82,
    "text": "bersembunyi"
   },
   {
-   "start": 10.366,
-   "end": 10.437,
+   "start": 9.82,
+   "end": 9.92,
    "text": "di"
   },
   {
-   "start": 10.437,
-   "end": 10.61,
+   "start": 9.92,
+   "end": 10.1,
    "text": "balik"
   },
   {
-   "start": 10.61,
-   "end": 11.047,
+   "start": 10.1,
+   "end": 10.5,
    "text": "gerobak,"
   },
   {
-   "start": 11.25,
-   "end": 11.433,
+   "start": 10.5,
+   "end": 10.9,
    "text": "dan"
   },
   {
-   "start": 11.433,
-   "end": 11.565,
+   "start": 10.9,
+   "end": 11.08,
    "text": "dua"
   },
   {
-   "start": 11.565,
-   "end": 11.941,
+   "start": 11.08,
+   "end": 11.44,
    "text": "prajurit"
   },
   {
-   "start": 11.941,
-   "end": 12.256,
+   "start": 11.44,
+   "end": 11.74,
    "text": "mengangkat"
   },
   {
-   "start": 12.256,
-   "end": 12.663,
+   "start": 11.74,
+   "end": 12.06,
    "text": "ember."
   },
   {
-   "start": 13.351,
-   "end": 13.645,
+   "start": 12.42,
+   "end": 12.66,
    "text": "Tetapi"
   },
   {
-   "start": 13.645,
-   "end": 13.95,
+   "start": 12.68,
+   "end": 12.96,
    "text": "pawang"
   },
   {
-   "start": 13.95,
-   "end": 14.133,
+   "start": 12.96,
+   "end": 13.14,
    "text": "tidak"
   },
   {
-   "start": 14.133,
-   "end": 14.397,
+   "start": 13.14,
+   "end": 13.52,
    "text": "menyiram"
   },
   {
-   "start": 14.397,
-   "end": 14.875,
+   "start": 13.52,
+   "end": 13.86,
    "text": "apinya."
   },
   {
-   "start": 15.559,
-   "end": 15.701,
+   "start": 14.26,
+   "end": 14.44,
    "text": "Ia"
   },
   {
-   "start": 15.701,
-   "end": 15.945,
+   "start": 14.44,
+   "end": 14.8,
    "text": "memompa"
   },
   {
-   "start": 15.945,
-   "end": 16.148,
+   "start": 14.8,
+   "end": 15.02,
    "text": "asap"
   },
   {
-   "start": 16.148,
-   "end": 16.382,
+   "start": 15.02,
+   "end": 15.44,
    "text": "tebal"
   },
   {
-   "start": 16.382,
-   "end": 16.443,
+   "start": 15.44,
+   "end": 15.56,
    "text": "ke"
   },
   {
-   "start": 16.443,
-   "end": 16.626,
+   "start": 15.56,
+   "end": 15.78,
    "text": "pintu"
   },
   {
-   "start": 16.626,
-   "end": 17.043,
+   "start": 15.78,
+   "end": 16.12,
    "text": "sarang,"
   },
   {
-   "start": 17.297,
-   "end": 17.51,
+   "start": 16.38,
+   "end": 16.54,
    "text": "lalu"
   },
   {
-   "start": 17.51,
-   "end": 17.744,
+   "start": 16.54,
+   "end": 16.82,
    "text": "membuka"
   },
   {
-   "start": 17.744,
-   "end": 18.079,
+   "start": 16.82,
+   "end": 17.22,
    "text": "atapnya"
   },
   {
-   "start": 18.079,
-   "end": 18.161,
+   "start": 17.22,
+   "end": 17.32,
    "text": "di"
   },
   {
-   "start": 18.161,
-   "end": 18.374,
+   "start": 17.32,
+   "end": 17.52,
    "text": "depan"
   },
   {
-   "start": 18.374,
-   "end": 18.902,
+   "start": 17.52,
+   "end": 17.98,
    "text": "kerumunan."
   },
   {
-   "start": 19.593,
-   "end": 20.122,
+   "start": 18.38,
+   "end": 18.8,
    "text": "Anehnya,"
   },
   {
-   "start": 20.356,
-   "end": 20.569,
+   "start": 19.16,
+   "end": 19.38,
    "text": "lebah"
   },
   {
-   "start": 20.569,
-   "end": 20.671,
+   "start": 19.38,
+   "end": 19.5,
    "text": "yang"
   },
   {
-   "start": 20.671,
-   "end": 20.813,
+   "start": 19.5,
+   "end": 19.7,
    "text": "tadi"
   },
   {
-   "start": 20.813,
-   "end": 21.169,
+   "start": 19.7,
+   "end": 20.18,
    "text": "berputar"
   },
   {
-   "start": 21.169,
-   "end": 21.433,
+   "start": 20.18,
+   "end": 20.34,
    "text": "seperti"
   },
   {
-   "start": 21.433,
-   "end": 21.595,
+   "start": 20.34,
+   "end": 20.68,
    "text": "awan"
   },
   {
-   "start": 21.596,
-   "end": 21.809,
+   "start": 20.68,
+   "end": 21.0,
    "text": "hitam"
   },
   {
-   "start": 21.809,
-   "end": 22.063,
+   "start": 21.0,
+   "end": 21.56,
    "text": "justru"
   },
   {
-   "start": 22.063,
-   "end": 22.378,
+   "start": 21.56,
+   "end": 21.92,
    "text": "turun"
   },
   {
-   "start": 22.378,
-   "end": 22.51,
+   "start": 21.92,
+   "end": 22.06,
    "text": "dan"
   },
   {
-   "start": 22.51,
-   "end": 22.805,
+   "start": 22.06,
+   "end": 22.4,
    "text": "menghilang"
   },
   {
-   "start": 22.805,
-   "end": 22.856,
+   "start": 22.4,
+   "end": 22.46,
    "text": "ke"
   },
   {
-   "start": 22.856,
-   "end": 23.262,
+   "start": 22.46,
+   "end": 22.72,
    "text": "dalam."
   },
   {
-   "start": 23.948,
-   "end": 24.293,
+   "start": 23.1,
+   "end": 23.34,
    "text": "Bukan"
   },
   {
-   "start": 24.293,
-   "end": 24.486,
+   "start": 23.34,
+   "end": 23.54,
    "text": "karena"
   },
   {
-   "start": 24.486,
-   "end": 24.751,
+   "start": 23.54,
+   "end": 23.84,
    "text": "asap"
   },
   {
-   "start": 24.751,
-   "end": 25.005,
+   "start": 23.84,
+   "end": 24.08,
    "text": "membuat"
   },
   {
-   "start": 25.005,
-   "end": 25.218,
+   "start": 24.08,
+   "end": 24.26,
    "text": "mereka"
   },
   {
-   "start": 25.218,
-   "end": 25.655,
+   "start": 24.26,
+   "end": 24.66,
    "text": "tidur."
   },
   {
-   "start": 26.336,
-   "end": 26.478,
+   "start": 25.0,
+   "end": 25.12,
    "text": "Di"
   },
   {
-   "start": 26.478,
-   "end": 26.864,
+   "start": 25.12,
+   "end": 25.46,
    "text": "alam,"
   },
   {
-   "start": 27.098,
-   "end": 27.332,
+   "start": 25.46,
+   "end": 26.0,
    "text": "asap"
   },
   {
-   "start": 27.332,
-   "end": 27.596,
+   "start": 26.0,
+   "end": 26.26,
    "text": "berarti"
   },
   {
-   "start": 27.596,
-   "end": 27.86,
+   "start": 26.26,
+   "end": 26.56,
    "text": "hutan"
   },
   {
-   "start": 27.86,
-   "end": 28.084,
+   "start": 26.56,
+   "end": 26.82,
    "text": "sedang"
   },
   {
-   "start": 28.084,
-   "end": 28.602,
+   "start": 26.82,
+   "end": 27.3,
    "text": "terbakar."
   },
   {
-   "start": 29.289,
-   "end": 29.502,
+   "start": 27.3,
+   "end": 27.86,
    "text": "Lebah"
   },
   {
-   "start": 29.502,
-   "end": 29.807,
+   "start": 27.86,
+   "end": 28.16,
    "text": "pekerja"
   },
   {
-   "start": 29.807,
-   "end": 30.01,
+   "start": 28.16,
+   "end": 28.48,
    "text": "segera"
   },
   {
-   "start": 30.01,
-   "end": 30.285,
+   "start": 28.48,
+   "end": 28.86,
    "text": "berlari"
   },
   {
-   "start": 30.285,
-   "end": 30.345,
+   "start": 28.86,
+   "end": 28.96,
    "text": "ke"
   },
   {
-   "start": 30.346,
-   "end": 30.498,
+   "start": 28.96,
+   "end": 29.08,
    "text": "sel"
   },
   {
-   "start": 30.498,
-   "end": 30.823,
+   "start": 29.08,
+   "end": 29.42,
    "text": "madu"
   },
   {
-   "start": 30.823,
-   "end": 30.955,
+   "start": 29.42,
+   "end": 29.74,
    "text": "dan"
   },
   {
-   "start": 30.955,
-   "end": 31.199,
+   "start": 29.74,
+   "end": 30.04,
    "text": "mengisi"
   },
   {
-   "start": 31.199,
-   "end": 31.474,
+   "start": 30.04,
+   "end": 30.38,
    "text": "perutnya"
   },
   {
-   "start": 31.474,
-   "end": 32.012,
+   "start": 30.38,
+   "end": 30.94,
    "text": "penuh-penuh,"
   },
   {
-   "start": 32.226,
-   "end": 32.5,
+   "start": 31.12,
+   "end": 31.34,
    "text": "seperti"
   },
   {
-   "start": 32.5,
-   "end": 32.683,
+   "start": 31.34,
+   "end": 31.58,
    "text": "orang"
   },
   {
-   "start": 32.683,
-   "end": 32.978,
+   "start": 31.58,
+   "end": 31.96,
    "text": "mengemasi"
   },
   {
-   "start": 32.978,
-   "end": 33.313,
+   "start": 31.96,
+   "end": 32.32,
    "text": "makanan"
   },
   {
-   "start": 33.313,
-   "end": 33.598,
+   "start": 32.32,
+   "end": 32.66,
    "text": "sebelum"
   },
   {
-   "start": 33.598,
-   "end": 33.862,
+   "start": 32.66,
+   "end": 32.98,
    "text": "rumahnya"
   },
   {
-   "start": 33.862,
-   "end": 34.278,
+   "start": 32.98,
+   "end": 33.3,
    "text": "hilang."
   },
   {
-   "start": 34.964,
-   "end": 35.177,
+   "start": 33.58,
+   "end": 33.88,
    "text": "Perut"
   },
   {
-   "start": 35.177,
-   "end": 35.279,
+   "start": 33.88,
+   "end": 33.98,
    "text": "yang"
   },
   {
-   "start": 35.279,
-   "end": 35.503,
+   "start": 33.98,
+   "end": 34.26,
    "text": "penuh"
   },
   {
-   "start": 35.503,
-   "end": 35.747,
+   "start": 34.26,
+   "end": 34.54,
    "text": "membuat"
   },
   {
-   "start": 35.747,
-   "end": 35.97,
+   "start": 34.54,
+   "end": 34.78,
    "text": "tubuh"
   },
   {
-   "start": 35.97,
-   "end": 36.173,
+   "start": 34.78,
+   "end": 34.92,
    "text": "mereka"
   },
   {
-   "start": 36.173,
-   "end": 36.427,
+   "start": 34.92,
+   "end": 35.34,
    "text": "berat"
   },
   {
-   "start": 36.427,
-   "end": 36.57,
+   "start": 35.34,
+   "end": 35.66,
    "text": "dan"
   },
   {
-   "start": 36.57,
-   "end": 36.773,
+   "start": 35.66,
+   "end": 35.98,
    "text": "sulit"
   },
   {
-   "start": 36.773,
-   "end": 37.068,
+   "start": 35.98,
+   "end": 36.28,
    "text": "menekuk"
   },
   {
-   "start": 37.068,
-   "end": 37.261,
+   "start": 36.28,
+   "end": 36.46,
    "text": "untuk"
   },
   {
-   "start": 37.261,
-   "end": 37.728,
+   "start": 36.46,
+   "end": 36.9,
    "text": "menyengat."
   },
   {
-   "start": 38.409,
-   "end": 38.673,
+   "start": 37.24,
+   "end": 37.52,
    "text": "Asap"
   },
   {
-   "start": 38.673,
-   "end": 38.856,
+   "start": 37.52,
+   "end": 37.66,
    "text": "juga"
   },
   {
-   "start": 38.856,
-   "end": 39.232,
+   "start": 37.66,
+   "end": 38.12,
    "text": "menutupi"
   },
   {
-   "start": 39.232,
-   "end": 39.425,
+   "start": 38.12,
+   "end": 38.34,
    "text": "bau"
   },
   {
-   "start": 39.425,
-   "end": 39.71,
+   "start": 38.34,
+   "end": 38.72,
    "text": "alarm"
   },
   {
-   "start": 39.71,
-   "end": 39.812,
+   "start": 38.72,
+   "end": 38.88,
    "text": "yang"
   },
   {
-   "start": 39.812,
-   "end": 40.035,
+   "start": 38.88,
+   "end": 39.18,
    "text": "menyuruh"
   },
   {
-   "start": 40.035,
-   "end": 40.33,
+   "start": 39.18,
+   "end": 39.48,
    "text": "koloni"
   },
   {
-   "start": 40.33,
-   "end": 40.594,
+   "start": 39.48,
+   "end": 39.86,
    "text": "menyerang"
   },
   {
-   "start": 40.594,
-   "end": 41.092,
+   "start": 39.86,
+   "end": 40.24,
    "text": "bersama."
   },
   {
-   "start": 41.773,
-   "end": 42.047,
+   "start": 40.6,
+   "end": 40.8,
    "text": "Jadi"
   },
   {
-   "start": 42.047,
-   "end": 42.24,
+   "start": 40.8,
+   "end": 41.06,
    "text": "sarang"
   },
   {
-   "start": 42.24,
-   "end": 42.444,
+   "start": 41.06,
+   "end": 41.24,
    "text": "itu"
   },
   {
-   "start": 42.444,
-   "end": 42.657,
+   "start": 41.24,
+   "end": 41.5,
    "text": "tidak"
   },
   {
-   "start": 42.657,
-   "end": 42.931,
+   "start": 41.5,
+   "end": 41.84,
    "text": "menjadi"
   },
   {
-   "start": 42.931,
-   "end": 43.358,
+   "start": 41.84,
+   "end": 42.22,
    "text": "jinak."
   },
   {
-   "start": 44.044,
-   "end": 44.369,
+   "start": 42.56,
+   "end": 42.84,
    "text": "Ribuan"
   },
   {
-   "start": 44.369,
-   "end": 44.654,
+   "start": 42.84,
+   "end": 43.14,
    "text": "lebah"
   },
   {
-   "start": 44.654,
-   "end": 44.867,
+   "start": 43.14,
+   "end": 43.3,
    "text": "hanya"
   },
   {
-   "start": 44.867,
-   "end": 45.08,
+   "start": 43.3,
+   "end": 43.54,
    "text": "sedang"
   },
   {
-   "start": 45.081,
-   "end": 45.345,
+   "start": 43.54,
+   "end": 43.9,
    "text": "sibuk"
   },
   {
-   "start": 45.345,
-   "end": 45.812,
+   "start": 43.9,
+   "end": 44.38,
    "text": "menyelamatkan"
   },
   {
-   "start": 45.812,
-   "end": 46.32,
+   "start": 44.38,
+   "end": 44.72,
    "text": "bekalnya."
   },
   {
-   "start": 47.002,
-   "end": 47.185,
+   "start": 45.18,
+   "end": 45.5,
    "text": "Pawang"
   },
   {
-   "start": 47.185,
-   "end": 47.48,
+   "start": 45.5,
+   "end": 45.86,
    "text": "mengangkat"
   },
   {
-   "start": 47.48,
-   "end": 47.754,
+   "start": 45.86,
+   "end": 46.18,
    "text": "bingkai"
   },
   {
-   "start": 47.754,
-   "end": 47.927,
+   "start": 46.18,
+   "end": 46.4,
    "text": "madu"
   },
   {
-   "start": 47.927,
-   "end": 48.486,
+   "start": 46.4,
+   "end": 46.98,
    "text": "raksasa,"
   },
   {
-   "start": 48.719,
-   "end": 49.055,
+   "start": 47.24,
+   "end": 47.52,
    "text": "memeriksa"
   },
   {
-   "start": 49.055,
-   "end": 49.451,
+   "start": 47.52,
+   "end": 47.9,
    "text": "ratu,"
   },
   {
-   "start": 49.685,
-   "end": 49.888,
+   "start": 48.16,
+   "end": 48.3,
    "text": "lalu"
   },
   {
-   "start": 49.888,
-   "end": 50.132,
+   "start": 48.3,
+   "end": 48.6,
    "text": "menutup"
   },
   {
-   "start": 50.132,
-   "end": 50.346,
+   "start": 48.6,
+   "end": 48.88,
    "text": "atap"
   },
   {
-   "start": 50.346,
-   "end": 50.6,
+   "start": 48.88,
+   "end": 49.16,
    "text": "sebelum"
   },
   {
-   "start": 50.6,
-   "end": 50.925,
+   "start": 49.16,
+   "end": 49.48,
    "text": "asapnya"
   },
   {
-   "start": 50.925,
-   "end": 51.341,
+   "start": 49.48,
+   "end": 49.78,
    "text": "hilang."
   },
   {
-   "start": 52.027,
-   "end": 52.251,
+   "start": 50.14,
+   "end": 50.38,
    "text": "Sore"
   },
   {
-   "start": 52.251,
-   "end": 52.505,
+   "start": 50.38,
+   "end": 50.62,
    "text": "itu"
   },
   {
-   "start": 52.505,
-   "end": 52.749,
+   "start": 50.88,
+   "end": 50.96,
    "text": "pasar"
   },
   {
-   "start": 52.749,
-   "end": 53.043,
+   "start": 50.96,
+   "end": 51.3,
    "text": "menjual"
   },
   {
-   "start": 53.043,
-   "end": 53.216,
+   "start": 51.3,
+   "end": 51.55,
    "text": "empat"
   },
   {
-   "start": 53.216,
-   "end": 53.358,
+   "start": 51.55,
+   "end": 51.8,
    "text": "puluh"
   },
   {
-   "start": 53.358,
-   "end": 53.541,
+   "start": 51.8,
+   "end": 52.04,
    "text": "kendi"
   },
   {
-   "start": 53.541,
-   "end": 53.805,
+   "start": 52.04,
+   "end": 52.38,
    "text": "madu"
   },
   {
-   "start": 53.806,
-   "end": 54.06,
+   "start": 52.38,
+   "end": 52.76,
    "text": "tanpa"
   },
   {
-   "start": 54.06,
-   "end": 54.253,
+   "start": 52.76,
+   "end": 52.98,
    "text": "satu"
   },
   {
-   "start": 54.253,
-   "end": 54.771,
+   "start": 52.98,
+   "end": 53.5,
    "text": "sengatan."
   },
   {
-   "start": 55.452,
-   "end": 55.726,
+   "start": 53.76,
+   "end": 54.0,
    "text": "Pemilik"
   },
   {
-   "start": 55.726,
-   "end": 56.011,
+   "start": 54.0,
+   "end": 54.24,
    "text": "pasar"
   },
   {
-   "start": 56.011,
-   "end": 56.295,
+   "start": 54.24,
+   "end": 54.68,
    "text": "menatap"
   },
   {
-   "start": 56.295,
-   "end": 56.468,
+   "start": 54.68,
+   "end": 54.88,
    "text": "alat"
   },
   {
-   "start": 56.468,
-   "end": 56.793,
+   "start": 54.88,
+   "end": 55.2,
    "text": "pengasap"
   },
   {
-   "start": 56.793,
-   "end": 56.976,
+   "start": 55.2,
+   "end": 55.46,
    "text": "kecil"
   },
   {
-   "start": 56.976,
-   "end": 57.362,
+   "start": 55.46,
+   "end": 55.66,
    "text": "itu."
   },
   {
-   "start": 58.046,
-   "end": 58.391,
+   "start": 55.66,
+   "end": 56.4,
    "text": "Ternyata"
   },
   {
-   "start": 58.391,
-   "end": 58.635,
+   "start": 56.4,
+   "end": 56.88,
    "text": "api"
   },
   {
-   "start": 58.635,
-   "end": 58.848,
+   "start": 56.88,
+   "end": 57.04,
    "text": "tidak"
   },
   {
-   "start": 58.848,
-   "end": 59.204,
+   "start": 57.04,
+   "end": 57.52,
    "text": "menenangkan"
   },
   {
-   "start": 59.204,
-   "end": 59.611,
+   "start": 57.52,
+   "end": 57.92,
    "text": "lebah."
   },
   {
-   "start": 60.289,
-   "end": 60.533,
+   "start": 58.0,
+   "end": 58.44,
    "text": "Api"
   },
   {
-   "start": 60.533,
-   "end": 60.797,
+   "start": 58.44,
+   "end": 58.68,
    "text": "membuat"
   },
   {
-   "start": 60.797,
-   "end": 61.031,
+   "start": 58.68,
+   "end": 59.12,
    "text": "seluruh"
   },
   {
-   "start": 61.031,
-   "end": 61.173,
+   "start": 59.12,
+   "end": 59.28,
    "text": "kota"
   },
   {
-   "start": 61.173,
-   "end": 61.417,
+   "start": 59.28,
+   "end": 59.5,
    "text": "kecil"
   },
   {
-   "start": 61.417,
-   "end": 61.61,
+   "start": 59.5,
+   "end": 59.7,
    "text": "mereka"
   },
   {
-   "start": 61.61,
-   "end": 62.007,
+   "start": 59.7,
+   "end": 60.26,
    "text": "percaya"
   },
   {
-   "start": 62.007,
-   "end": 62.251,
+   "start": 60.26,
+   "end": 60.52,
    "text": "sedang"
   },
   {
-   "start": 62.251,
-   "end": 62.769,
+   "start": 60.52,
+   "end": 60.94,
    "text": "mengungsi."
   }
  ],
  "cues": [
   {
-   "start": 0.095,
-   "end": 0.603,
+   "start": 0.0,
+   "end": 0.54,
    "text": "Saat ribuan",
    "word": 0
   },
   {
-   "start": 0.603,
-   "end": 0.969,
+   "start": 0.54,
+   "end": 1.02,
    "text": "lebah mulai",
    "word": 2
   },
   {
-   "start": 0.969,
-   "end": 1.955,
+   "start": 1.02,
+   "end": 2.02,
    "text": "marah, pawangnya",
    "word": 4
   },
   {
-   "start": 1.955,
-   "end": 2.433,
+   "start": 2.02,
+   "end": 2.52,
    "text": "malah menyalakan",
    "word": 6
   },
   {
-   "start": 2.433,
-   "end": 2.849,
+   "start": 2.52,
+   "end": 3.16,
    "text": "api tepat",
    "word": 8
   },
   {
-   "start": 2.849,
-   "end": 3.66,
+   "start": 3.16,
+   "end": 3.88,
    "text": "di depan sarang.",
    "word": 10
   },
   {
-   "start": 4.218,
-   "end": 4.675,
+   "start": 4.12,
+   "end": 4.52,
    "text": "Pemilik pasar",
    "word": 13
   },
   {
-   "start": 4.675,
-   "end": 5.64,
+   "start": 4.52,
+   "end": 5.42,
    "text": "berteriak, satu",
    "word": 15
   },
   {
-   "start": 5.64,
-   "end": 6.159,
+   "start": 5.42,
+   "end": 5.92,
    "text": "percik saja",
    "word": 17
   },
   {
-   "start": 6.159,
-   "end": 6.646,
+   "start": 5.92,
+   "end": 6.48,
    "text": "bisa membakar",
    "word": 19
   },
   {
-   "start": 6.646,
-   "end": 7.813,
+   "start": 6.48,
+   "end": 7.58,
    "text": "seluruh festival madu.",
    "word": 21
   },
   {
-   "start": 8.384,
-   "end": 8.953,
+   "start": 7.82,
+   "end": 8.44,
    "text": "Pedagang menutup",
    "word": 24
   },
   {
-   "start": 8.953,
-   "end": 9.939,
+   "start": 8.44,
+   "end": 9.38,
    "text": "kendi, anak-anak",
    "word": 26
   },
   {
-   "start": 9.939,
-   "end": 10.437,
+   "start": 9.38,
+   "end": 9.92,
    "text": "bersembunyi di",
    "word": 28
   },
   {
-   "start": 10.437,
-   "end": 11.167,
+   "start": 9.92,
+   "end": 10.5,
    "text": "balik gerobak,",
    "word": 30
   },
   {
-   "start": 11.25,
-   "end": 11.565,
+   "start": 10.5,
+   "end": 11.08,
    "text": "dan dua",
    "word": 32
   },
   {
-   "start": 11.565,
-   "end": 12.783,
+   "start": 11.08,
+   "end": 12.18,
    "text": "prajurit mengangkat ember.",
    "word": 34
   },
   {
-   "start": 13.351,
-   "end": 13.95,
+   "start": 12.42,
+   "end": 12.96,
    "text": "Tetapi pawang",
    "word": 37
   },
   {
-   "start": 13.95,
-   "end": 14.995,
+   "start": 12.96,
+   "end": 13.98,
    "text": "tidak menyiram apinya.",
    "word": 39
   },
   {
-   "start": 15.559,
-   "end": 15.945,
+   "start": 14.26,
+   "end": 14.8,
    "text": "Ia memompa",
    "word": 42
   },
   {
-   "start": 15.945,
-   "end": 16.382,
+   "start": 14.8,
+   "end": 15.44,
    "text": "asap tebal",
    "word": 44
   },
   {
-   "start": 16.382,
-   "end": 16.626,
+   "start": 15.44,
+   "end": 15.78,
    "text": "ke pintu",
    "word": 46
   },
   {
-   "start": 16.626,
-   "end": 17.51,
+   "start": 15.78,
+   "end": 16.54,
    "text": "sarang, lalu",
    "word": 48
   },
   {
-   "start": 17.51,
-   "end": 18.079,
+   "start": 16.54,
+   "end": 17.22,
    "text": "membuka atapnya",
    "word": 50
   },
   {
-   "start": 18.079,
-   "end": 19.022,
+   "start": 17.22,
+   "end": 18.1,
    "text": "di depan kerumunan.",
    "word": 52
   },
   {
-   "start": 19.593,
-   "end": 20.569,
+   "start": 18.38,
+   "end": 19.38,
    "text": "Anehnya, lebah",
    "word": 55
   },
   {
-   "start": 20.569,
-   "end": 20.813,
+   "start": 19.38,
+   "end": 19.7,
    "text": "yang tadi",
    "word": 57
   },
   {
-   "start": 20.813,
-   "end": 21.433,
+   "start": 19.7,
+   "end": 20.34,
    "text": "berputar seperti",
    "word": 59
   },
   {
-   "start": 21.433,
-   "end": 21.809,
+   "start": 20.34,
+   "end": 21.0,
    "text": "awan hitam",
    "word": 61
   },
   {
-   "start": 21.809,
-   "end": 22.378,
+   "start": 21.0,
+   "end": 21.92,
    "text": "justru turun",
    "word": 63
   },
   {
-   "start": 22.378,
-   "end": 22.805,
+   "start": 21.92,
+   "end": 22.4,
    "text": "dan menghilang",
    "word": 65
   },
   {
-   "start": 22.805,
-   "end": 23.382,
+   "start": 22.4,
+   "end": 22.84,
    "text": "ke dalam.",
    "word": 67
   },
   {
-   "start": 23.948,
-   "end": 24.486,
+   "start": 23.1,
+   "end": 23.54,
    "text": "Bukan karena",
    "word": 69
   },
   {
-   "start": 24.486,
-   "end": 25.005,
+   "start": 23.54,
+   "end": 24.08,
    "text": "asap membuat",
    "word": 71
   },
   {
-   "start": 25.005,
-   "end": 25.775,
+   "start": 24.08,
+   "end": 24.78,
    "text": "mereka tidur.",
    "word": 73
   },
   {
-   "start": 26.336,
-   "end": 26.984,
+   "start": 25.0,
+   "end": 25.46,
    "text": "Di alam,",
    "word": 75
   },
   {
-   "start": 27.098,
-   "end": 27.596,
+   "start": 25.46,
+   "end": 26.26,
    "text": "asap berarti",
    "word": 77
   },
   {
-   "start": 27.596,
-   "end": 28.722,
+   "start": 26.26,
+   "end": 27.3,
    "text": "hutan sedang terbakar.",
    "word": 79
   },
   {
-   "start": 29.289,
-   "end": 29.807,
+   "start": 27.3,
+   "end": 28.16,
    "text": "Lebah pekerja",
    "word": 82
   },
   {
-   "start": 29.807,
-   "end": 30.285,
+   "start": 28.16,
+   "end": 28.86,
    "text": "segera berlari",
    "word": 84
   },
   {
-   "start": 30.285,
-   "end": 30.498,
+   "start": 28.86,
+   "end": 29.08,
    "text": "ke sel",
    "word": 86
   },
   {
-   "start": 30.498,
-   "end": 30.955,
+   "start": 29.08,
+   "end": 29.74,
    "text": "madu dan",
    "word": 88
   },
   {
-   "start": 30.955,
-   "end": 31.474,
+   "start": 29.74,
+   "end": 30.38,
    "text": "mengisi perutnya",
    "word": 90
   },
   {
-   "start": 31.474,
-   "end": 32.5,
+   "start": 30.38,
+   "end": 31.34,
    "text": "penuh-penuh, seperti",
    "word": 92
   },
   {
-   "start": 32.5,
-   "end": 32.978,
+   "start": 31.34,
+   "end": 31.96,
    "text": "orang mengemasi",
    "word": 94
   },
   {
-   "start": 32.978,
-   "end": 33.598,
+   "start": 31.96,
+   "end": 32.66,
    "text": "makanan sebelum",
    "word": 96
   },
   {
-   "start": 33.598,
-   "end": 34.398,
+   "start": 32.66,
+   "end": 33.42,
    "text": "rumahnya hilang.",
    "word": 98
   },
   {
-   "start": 34.964,
-   "end": 35.279,
+   "start": 33.58,
+   "end": 33.98,
    "text": "Perut yang",
    "word": 100
   },
   {
-   "start": 35.279,
-   "end": 35.747,
+   "start": 33.98,
+   "end": 34.54,
    "text": "penuh membuat",
    "word": 102
   },
   {
-   "start": 35.747,
-   "end": 36.173,
+   "start": 34.54,
+   "end": 34.92,
    "text": "tubuh mereka",
    "word": 104
   },
   {
-   "start": 36.173,
-   "end": 36.57,
+   "start": 34.92,
+   "end": 35.66,
    "text": "berat dan",
    "word": 106
   },
   {
-   "start": 36.57,
-   "end": 37.068,
+   "start": 35.66,
+   "end": 36.28,
    "text": "sulit menekuk",
    "word": 108
   },
   {
-   "start": 37.068,
-   "end": 37.848,
+   "start": 36.28,
+   "end": 37.02,
    "text": "untuk menyengat.",
    "word": 110
   },
   {
-   "start": 38.409,
-   "end": 38.856,
+   "start": 37.24,
+   "end": 37.66,
    "text": "Asap juga",
    "word": 112
   },
   {
-   "start": 38.856,
-   "end": 39.425,
+   "start": 37.66,
+   "end": 38.34,
    "text": "menutupi bau",
    "word": 114
   },
   {
-   "start": 39.425,
-   "end": 39.812,
+   "start": 38.34,
+   "end": 38.88,
    "text": "alarm yang",
    "word": 116
   },
   {
-   "start": 39.812,
-   "end": 40.33,
+   "start": 38.88,
+   "end": 39.48,
    "text": "menyuruh koloni",
    "word": 118
   },
   {
-   "start": 40.33,
-   "end": 41.212,
+   "start": 39.48,
+   "end": 40.36,
    "text": "menyerang bersama.",
    "word": 120
   },
   {
-   "start": 41.773,
-   "end": 42.24,
+   "start": 40.6,
+   "end": 41.06,
    "text": "Jadi sarang",
    "word": 122
   },
   {
-   "start": 42.24,
-   "end": 42.657,
+   "start": 41.06,
+   "end": 41.5,
    "text": "itu tidak",
    "word": 124
   },
   {
-   "start": 42.657,
-   "end": 43.478,
+   "start": 41.5,
+   "end": 42.34,
    "text": "menjadi jinak.",
    "word": 126
   },
   {
-   "start": 44.044,
-   "end": 44.654,
+   "start": 42.56,
+   "end": 43.14,
    "text": "Ribuan lebah",
    "word": 128
   },
   {
-   "start": 44.654,
-   "end": 45.081,
+   "start": 43.14,
+   "end": 43.54,
    "text": "hanya sedang",
    "word": 130
   },
   {
-   "start": 45.081,
-   "end": 46.44,
+   "start": 43.54,
+   "end": 44.84,
    "text": "sibuk menyelamatkan bekalnya.",
    "word": 132
   },
   {
-   "start": 47.002,
-   "end": 47.48,
+   "start": 45.18,
+   "end": 45.86,
    "text": "Pawang mengangkat",
    "word": 135
   },
   {
-   "start": 47.48,
-   "end": 47.927,
+   "start": 45.86,
+   "end": 46.4,
    "text": "bingkai madu",
    "word": 137
   },
   {
-   "start": 47.927,
-   "end": 49.055,
+   "start": 46.4,
+   "end": 47.52,
    "text": "raksasa, memeriksa",
    "word": 139
   },
   {
-   "start": 49.055,
-   "end": 49.888,
+   "start": 47.52,
+   "end": 48.3,
    "text": "ratu, lalu",
    "word": 141
   },
   {
-   "start": 49.888,
-   "end": 50.346,
+   "start": 48.3,
+   "end": 48.88,
    "text": "menutup atap",
    "word": 143
   },
   {
-   "start": 50.346,
-   "end": 51.461,
+   "start": 48.88,
+   "end": 49.9,
    "text": "sebelum asapnya hilang.",
    "word": 145
   },
   {
-   "start": 52.027,
-   "end": 52.505,
+   "start": 50.14,
+   "end": 50.74,
    "text": "Sore itu",
    "word": 148
   },
   {
-   "start": 52.505,
-   "end": 53.043,
+   "start": 50.88,
+   "end": 51.3,
    "text": "pasar menjual",
    "word": 150
   },
   {
-   "start": 53.043,
-   "end": 53.358,
+   "start": 51.3,
+   "end": 51.8,
    "text": "empat puluh",
    "word": 152
   },
   {
-   "start": 53.358,
-   "end": 53.806,
+   "start": 51.8,
+   "end": 52.38,
    "text": "kendi madu",
    "word": 154
   },
   {
-   "start": 53.806,
-   "end": 54.891,
+   "start": 52.38,
+   "end": 53.62,
    "text": "tanpa satu sengatan.",
    "word": 156
   },
   {
-   "start": 55.452,
-   "end": 56.011,
+   "start": 53.76,
+   "end": 54.24,
    "text": "Pemilik pasar",
    "word": 159
   },
   {
-   "start": 56.011,
-   "end": 56.468,
+   "start": 54.24,
+   "end": 54.88,
    "text": "menatap alat",
    "word": 161
   },
   {
-   "start": 56.468,
-   "end": 57.482,
+   "start": 54.88,
+   "end": 55.66,
    "text": "pengasap kecil itu.",
    "word": 163
   },
   {
-   "start": 58.046,
-   "end": 58.635,
+   "start": 55.66,
+   "end": 56.88,
    "text": "Ternyata api",
    "word": 166
   },
   {
-   "start": 58.635,
-   "end": 59.731,
+   "start": 56.88,
+   "end": 58.0,
    "text": "tidak menenangkan lebah.",
    "word": 168
   },
   {
-   "start": 60.289,
-   "end": 60.797,
+   "start": 58.0,
+   "end": 58.68,
    "text": "Api membuat",
    "word": 171
   },
   {
-   "start": 60.797,
-   "end": 61.173,
+   "start": 58.68,
+   "end": 59.28,
    "text": "seluruh kota",
    "word": 173
   },
   {
-   "start": 61.173,
-   "end": 61.61,
+   "start": 59.28,
+   "end": 59.7,
    "text": "kecil mereka",
    "word": 175
   },
   {
-   "start": 61.61,
-   "end": 62.889,
+   "start": 59.7,
+   "end": 61.06,
    "text": "percaya sedang mengungsi.",
    "word": 177
   }
